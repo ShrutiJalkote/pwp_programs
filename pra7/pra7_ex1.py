@@ -1,0 +1,5 @@
+tuple1=(2,5,8,1,4,3)
+res=min(tuple1)
+print('Minimum:',res)
+res=max(tuple1)
+print('Maximum:',res)

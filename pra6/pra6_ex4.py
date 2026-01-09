@@ -1,0 +1,3 @@
+list1=[6,2,5]
+print("Smallest number=",min(list1))
+

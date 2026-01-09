@@ -1,0 +1,12 @@
+f=open("s2.txt","r")
+s=f.read()
+print(s)
+print(f.read())
+f=open("s1.txt","r")
+print(f.readline())
+f=open("s2.txt","r")
+print(f.readlines())
+f=open("s1.txt","r")
+for line in f:
+    print(line)
+f.close()

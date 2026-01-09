@@ -1,0 +1,6 @@
+fr=open("sample.txt","r")
+fw=open("output.txt","w")
+a=[]
+a=fr.read()
+fr.write(a)
+print("file is copied")

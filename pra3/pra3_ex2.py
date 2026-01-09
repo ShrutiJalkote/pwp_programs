@@ -1,0 +1,7 @@
+bits=int(input("Enter the number of bits:"))
+mb=bits/(1024*1024*8)
+print("Megabytes: ",mb)
+gb=bits/(1024*1024*1024*8)
+print("Geghabytes: ",gb)
+tb=bits/(1024*1024*1024*1024*8)
+print("Terabytes: ",tb)
